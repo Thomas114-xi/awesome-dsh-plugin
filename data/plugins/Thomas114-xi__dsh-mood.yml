@@ -1,0 +1,6 @@
+url: https://github.com/Thomas114-xi/dsh-mood
+name: Thomas114-xi/dsh-mood
+category: identity
+description:
+  en: A DSH plugin that gives replies a mood: nine emotion axes accumulate and fade, and judging is taught by your own examples.
+  zh: 给回复带上心情的 DSH 插件：九根心情轴跨轮累积、按时间回落，判断标准靠你自己的示例教。
